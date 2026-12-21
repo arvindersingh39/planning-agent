@@ -1,0 +1,12 @@
+# Pick a model for each of the three roles. Leave a line empty to keep the built-in default (claude-opus-5-5).
+#
+#   "vendor/model"   -> runs on OpenRouter (e.g. "openai/gpt-6.3-astra"; ids at https://openrouter.ai/models)
+#   "claude-..."     -> runs on Anthropic directly (e.g. "claude-opus-5-5"; needs ANTHROPIC_API_KEY)
+#
+# Check it with:  uv run council doctor
+
+planner = ""   # writes and revises the plan (also does the prior-art search and triage cards); your strongest model
+critic = ""    # finds flaws: engineering, research validity, math; best from a different model family than the planner
+judge = ""     # settles disputes between planner and critics (also compares ideas in triage); careful reasoning
+
+# Note: the math checks can only run code (and mark issues "verified") when critic is a claude-... model.

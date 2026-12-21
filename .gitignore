@@ -1,0 +1,17 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Secrets: never commit
+.env
+
+# Local working files (templates live in examples/; create yours with `council init`)
+runs/
+problems/
+council.toml
+models.toml
+research_profile.md
+decisions.jsonl
